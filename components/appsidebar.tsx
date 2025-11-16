@@ -66,7 +66,6 @@ export function AppSidebar() {
         </SidebarContent>
         <SidebarFooter>
             <Userdata user={{
-                avatar: "adada",
                 name: "John Doe",
                 email: "johndoe@gruntmag.com"
             }}/>
