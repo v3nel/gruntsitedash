@@ -26,5 +26,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/:path*"], // Apply middleware to all pages
+  matcher: ["/:path*"],
 };
