@@ -9,7 +9,7 @@ import {
   SidebarMenuButton,
   SidebarGroupLabel,
 } from "@/components/ui/sidebar"
-import { LayoutGrid, ContactRound, Users2, PodcastIcon, Send } from "lucide-react";
+import { LayoutGrid, Users2, PodcastIcon, Send } from "lucide-react";
 import Image from "next/image";
 import { Userdata } from "@/components/user";
 
