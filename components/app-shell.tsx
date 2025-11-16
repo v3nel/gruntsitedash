@@ -17,8 +17,6 @@ import {
 export default function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() ?? "";
 
-  console.log("Current pathname:", pathname);
-
   const showSidebar = !pathname.startsWith("/login");
 
   const router = useRouter();
