@@ -27,7 +27,6 @@ export function Userdata({
     user: {
         name: string;
         email: string;
-        avatar: string;
     };
 }) {
     const isMobile = useIsMobile(); // Use the custom hook
