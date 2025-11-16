@@ -31,7 +31,9 @@ export default function PodcastsPage() {
                         </CardDescription>
                     </CardHeader>
                 </Card>
-                <Card></Card>
+                <Card>
+                    
+                </Card>
                 <Card></Card>
             </div>
         </div>
