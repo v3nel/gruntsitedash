@@ -56,8 +56,8 @@ export default function Login() {
             </div>
             <Card className="w-full max-w-sm">
                 <CardHeader>
-                    <CardTitle>Login</CardTitle>
-                    <CardDescription>Connectez vous pour accéder au dashboard admin</CardDescription>
+                    <CardTitle>Se Connecter</CardTitle>
+                    <CardDescription>Connectez vous pour accéder au dashboard</CardDescription>
                 </CardHeader>
                 <CardContent>
                     <form onSubmit={handleSumbit}>
