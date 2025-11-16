@@ -84,7 +84,7 @@ export function Userdata({
                         </DropdownMenuGroup>
                         <DropdownMenuSeparator/>
                         <DropdownMenuItem>
-                            Log out
+                            Se Déconnecter
                         </DropdownMenuItem>
                     </DropdownMenuContent>
                 </DropdownMenu>
