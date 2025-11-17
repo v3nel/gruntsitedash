@@ -19,6 +19,8 @@ import {
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { z } from "zod";
+import { useTheme } from "next-themes";
+import { ShineBorder } from "@/components/ui/shine-border"
 
 const loginScheme = z.object({
     email: z.email(),
@@ -27,6 +29,7 @@ const loginScheme = z.object({
 
 export default function Login() {
     const router = useRouter();
+    const theme = useTheme();
 
     const handleSumbit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
@@ -50,12 +53,14 @@ export default function Login() {
 
     return (
         <div className="min-h-screen flex flex-col gap-8 items-center justify-center">
-            <div>
-                <Image src="/logo/grunt-logo-dark.svg" alt="Logo" width={210} height={55} className="block dark:hidden" />
-                <Image src="/logo/grunt-logo-light.svg" alt="Logo" width={210} height={55} className="hidden dark:block" />
-            </div>
-            <Card className="w-full max-w-sm">
+            
+            <Card className="relative w-full max-w-sm overflow-hidden">
+                <ShineBorder shineColor={theme.theme === "dark" ? "white" : "black"}/>
                 <CardHeader>
+                    <div className="pb-8 items-center justify-center flex flex-col pt-3">
+                        <Image src="/logo/grunt-logo-dark.svg" alt="Logo" width={210} height={55} className="block dark:hidden" />
+                        <Image src="/logo/grunt-logo-light.svg" alt="Logo" width={210} height={55} className="hidden dark:block" />
+                    </div>
                     <CardTitle>Se Connecter</CardTitle>
                     <CardDescription>Connectez vous pour accéder au dashboard</CardDescription>
                 </CardHeader>
